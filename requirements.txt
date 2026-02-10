@@ -1,6 +1,15 @@
-streamlit
-pandas
-numpy
-rapidfuzz
-Metaphone
-jellyfish
+streamlit>=1.54.0
+pandas>=2.3.0
+numpy>=2.4.0
+
+# Fuzzy / phonetic matching
+rapidfuzz>=3.14.0
+Metaphone>=0.6
+jellyfish>=1.2.1
+
+# Excel support (CRITICAL)
+openpyxl>=3.1.2
+xlsxwriter>=3.2.0
+
+# Optional but recommended
+pyarrow>=23.0.0
